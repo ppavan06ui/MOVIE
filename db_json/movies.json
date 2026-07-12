@@ -1,0 +1,80 @@
+[
+    {
+        "title": "Leo",
+        "genre": "Action",
+        "language": "Tamil",
+        "duration": "2h 44m",
+        "rating": "8.2",
+        "releaseDate": "2023-10-19",
+        "poster": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=400&q=80",
+        "banner": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80",
+        "trailer": "https://www.youtube.com/embed/CoYorK0dJkU",
+        "description": "An action thriller movie directed by Lokesh Kanagaraj, starring Vijay, Sanjay Dutt, and Trisha.",
+        "_id": "b3dd8e2762a644eab5236cc3b5169947"
+    },
+    {
+        "title": "Pushpa 2",
+        "genre": "Action",
+        "language": "Telugu",
+        "duration": "3h 10m",
+        "rating": "8.5",
+        "releaseDate": "2024-12-05",
+        "poster": "https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?auto=format&fit=crop&w=400&q=80",
+        "banner": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=1200&q=80",
+        "trailer": "https://www.youtube.com/embed/1kVPz2xU36E",
+        "description": "The highly anticipated sequel to Pushpa: The Rise, depicting the clash between Pushpa Raj and Bhanwar Singh Shekhawat.",
+        "_id": "099a658d8fb44ffda79a3df28a867963"
+    },
+    {
+        "title": "Kalki 2898 AD",
+        "genre": "Sci-Fi",
+        "language": "Telugu",
+        "duration": "3h",
+        "rating": "8.9",
+        "releaseDate": "2024-06-27",
+        "poster": "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?auto=format&fit=crop&w=400&q=80",
+        "banner": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=1200&q=80",
+        "trailer": "https://www.youtube.com/embed/kQDd1AhGIHk",
+        "description": "A modern mythology-inspired sci-fi epic tracking the journey of Bhairava and the protector of the womb.",
+        "_id": "41958d3828e741dcbda113abb7590cb7"
+    },
+    {
+        "title": "Jawan",
+        "genre": "Action",
+        "language": "Hindi",
+        "duration": "2h 50m",
+        "rating": "8.3",
+        "releaseDate": "2023-09-07",
+        "poster": "https://images.unsplash.com/photo-1509281373149-e957c6296406?auto=format&fit=crop&w=400&q=80",
+        "banner": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=1200&q=80",
+        "trailer": "https://www.youtube.com/embed/MWOlnHrskpY",
+        "description": "A high-octane action thriller highlighting a man's emotional journey to rectify the wrongs in society.",
+        "_id": "9ccbd27b8b3d44d0a9564a5f1b143afe"
+    },
+    {
+        "title": "Avatar: The Way of Water",
+        "genre": "Sci-Fi",
+        "language": "English",
+        "duration": "3h 12m",
+        "rating": "8.7",
+        "releaseDate": "2022-12-16",
+        "poster": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=400&q=80",
+        "banner": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=1200&q=80",
+        "trailer": "https://www.youtube.com/embed/d9MyW72ELq0",
+        "description": "Jake Sully lives with his newfound family formed on the extrasolar moon Pandora. Once a familiar threat returns, Jake must work with Neytiri.",
+        "_id": "ec360172453a4aca805821c5d406c4c9"
+    },
+    {
+        "title": "Dune",
+        "genre": "Sci-Fi",
+        "language": "English",
+        "duration": "2h 35m",
+        "rating": "8.8",
+        "releaseDate": "",
+        "poster": "",
+        "banner": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500",
+        "trailer": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        "description": "An epic sci-fi movie Dune.",
+        "_id": "7df8a0e7c8a94ecca9991ea3a0697c32"
+    }
+]

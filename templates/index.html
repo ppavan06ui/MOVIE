@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CinePass - Premium Movie Ticket Booking</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <!-- Full-screen App Loader -->
+    <div id="app-loader" class="app-loader">
+        <div class="spinner"></div>
+        <p>Initializing Cinema Experience...</p>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Application Wrapper -->
+    <div id="app-wrapper">
+        <!-- Sticky Navigation Header -->
+        <header class="main-header">
+            <div class="header-container">
+                <a href="#/" class="logo">
+                    <span class="logo-icon"><i class="fa-solid fa-ticket-simple"></i></span>
+                    <span class="logo-text">Cine<span>Pass</span></span>
+                </a>
+                
+                <!-- Search bar (Only shown on customer views) -->
+                <div class="search-box" id="header-search-box">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="movie-search-input" placeholder="Search movies by title...">
+                </div>
+
+                <nav class="nav-links">
+                    <a href="#/" class="nav-item active" id="nav-home"><i class="fa-solid fa-house"></i> Home</a>
+                    <a href="#/bookings" class="nav-item customer-only" id="nav-bookings"><i class="fa-solid fa-history"></i> My Bookings</a>
+                    <a href="#/admin/dashboard" class="nav-item admin-only" id="nav-admin-dashboard"><i class="fa-solid fa-chart-line"></i> Admin Portal</a>
+                </nav>
+
+                <div class="auth-section" id="auth-header-section">
+                    <!-- Dynamic state handled in JS -->
+                    <button class="btn btn-primary" onclick="window.location.hash = '#/login'"><i class="fa-solid fa-sign-in-alt"></i> Login</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Dynamic Content Region -->
+        <main class="main-content" id="main-content-area">
+            <!-- Dynamic pages will be injected here by app.js -->
+        </main>
+
+        <!-- Footer -->
+        <footer class="main-footer">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon"><i class="fa-solid fa-ticket-simple"></i></span>
+                        <span class="logo-text">Cine<span>Pass</span></span>
+                    </div>
+                    <p>Experience movies like never before. Seamless seat booking, instant tickets, and the best cinema viewing.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <a href="#/" onclick="filterByGenre('Action')">Action</a>
+                    <a href="#/" onclick="filterByGenre('Sci-Fi')">Sci-Fi</a>
+                    <a href="#/" onclick="filterByGenre('Drama')">Drama</a>
+                    <a href="#/" onclick="filterByGenre('Comedy')">Comedy</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Languages</h4>
+                    <a href="#/" onclick="filterByLanguage('Telugu')">Telugu</a>
+                    <a href="#/" onclick="filterByLanguage('Tamil')">Tamil</a>
+                    <a href="#/" onclick="filterByLanguage('Hindi')">Hindi</a>
+                    <a href="#/" onclick="filterByLanguage('English')">English</a>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fa-solid fa-envelope"></i> support@cinepass.com</p>
+                    <p><i class="fa-solid fa-phone"></i> +1 800 123 4567</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CinePass Movie Tickets Booking Platform. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Dynamic Modal System -->
+    <div id="modal-container" class="modal-container">
+        <div class="modal-box" id="modal-box">
+            <span class="close-modal-btn" onclick="closeModal()">&times;</span>
+            <div class="modal-content" id="modal-inner-content">
+                <!-- Injected Modal Views -->
+            </div>
+        </div>
+    </div>
+
+    <!-- App Script -->
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

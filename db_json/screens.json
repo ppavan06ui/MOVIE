@@ -1,0 +1,92 @@
+[
+    {
+        "theatreId": "89a46e096b9c4f32b3c39596db3150ab",
+        "screenName": "Screen 1",
+        "totalSeats": 120,
+        "_id": "6575cabe46f1460a97a32113dc96c51e"
+    },
+    {
+        "theatreId": "89a46e096b9c4f32b3c39596db3150ab",
+        "screenName": "Screen 2",
+        "totalSeats": 120,
+        "_id": "0975ad994a1f4e569df56864ff85b832"
+    },
+    {
+        "theatreId": "89a46e096b9c4f32b3c39596db3150ab",
+        "screenName": "Screen 3",
+        "totalSeats": 120,
+        "_id": "1fce415a094749a0856dacf3727fc730"
+    },
+    {
+        "theatreId": "89a46e096b9c4f32b3c39596db3150ab",
+        "screenName": "Screen 4",
+        "totalSeats": 120,
+        "_id": "c68d85414abe4afc83b69151ed3004f3"
+    },
+    {
+        "theatreId": "89a46e096b9c4f32b3c39596db3150ab",
+        "screenName": "Screen 5",
+        "totalSeats": 120,
+        "_id": "3439ec73475b4b2c83434c86ea290a50"
+    },
+    {
+        "theatreId": "30c8adba60fd4346b8ccd7a8ad9536c1",
+        "screenName": "Screen 1",
+        "totalSeats": 120,
+        "_id": "717126803260474fa8eb3d4451398ac5"
+    },
+    {
+        "theatreId": "30c8adba60fd4346b8ccd7a8ad9536c1",
+        "screenName": "Screen 2",
+        "totalSeats": 120,
+        "_id": "780121158d1a4d39bcc829e9ed4ec935"
+    },
+    {
+        "theatreId": "30c8adba60fd4346b8ccd7a8ad9536c1",
+        "screenName": "Screen 3",
+        "totalSeats": 120,
+        "_id": "c31319d6697a4102a6d216862ae7c6c0"
+    },
+    {
+        "theatreId": "30c8adba60fd4346b8ccd7a8ad9536c1",
+        "screenName": "Screen 4",
+        "totalSeats": 120,
+        "_id": "4ec08735d30d414da97857c37d516db1"
+    },
+    {
+        "theatreId": "f65c46e0a26c4468b41ec7c1a65b1d37",
+        "screenName": "Screen 1",
+        "totalSeats": 120,
+        "_id": "33ce338b5de44f08b02b28d5b4d50b88"
+    },
+    {
+        "theatreId": "f65c46e0a26c4468b41ec7c1a65b1d37",
+        "screenName": "Screen 2",
+        "totalSeats": 120,
+        "_id": "be66437bbac5496f9335472c2944a453"
+    },
+    {
+        "theatreId": "f65c46e0a26c4468b41ec7c1a65b1d37",
+        "screenName": "Screen 3",
+        "totalSeats": 120,
+        "_id": "fc8d4d3e2e66455c9148933102576e39"
+    },
+    {
+        "theatreId": "f65c46e0a26c4468b41ec7c1a65b1d37",
+        "screenName": "Screen 4",
+        "totalSeats": 120,
+        "_id": "0787819b9c5c41a5bf8a88f6efd50a82"
+    },
+    {
+        "theatreId": "f65c46e0a26c4468b41ec7c1a65b1d37",
+        "screenName": "Screen 5",
+        "totalSeats": 120,
+        "_id": "495917e9965d48319e477c0af6756166"
+    },
+    {
+        "theatreId": "f65c46e0a26c4468b41ec7c1a65b1d37",
+        "screenName": "Screen 6",
+        "totalSeats": 120,
+        "_id": "cad2223a7ca840bdb2aaf2a061b61b54"
+    }
+]

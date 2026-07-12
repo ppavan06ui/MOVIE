@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Admin",
+        "email": "admin@movies.com",
+        "phone": "9999999999",
+        "password": "admin123",
+        "role": "admin",
+        "_id": "bb6fd14ac4e14fdeadd777893e7f533d"
+    },
+    {
+        "name": "Rahul Sharma",
+        "email": "rahul@gmail.com",
+        "phone": "9876543210",
+        "password": "rahul123",
+        "role": "customer",
+        "_id": "71558b3158ce453cb64054216dacb12e"
+    },
+    {
+        "name": "Priya Verma",
+        "email": "priya@gmail.com",
+        "phone": "8765432109",
+        "password": "priya123",
+        "role": "customer",
+        "_id": "bda7af8441d949b9b4aa4b61926f53d6"
+    }
+]

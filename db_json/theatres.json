@@ -1,0 +1,23 @@
+[
+    {
+        "theatreName": "PVR Cinemas",
+        "city": "Hyderabad",
+        "address": "Cyber City Mall, Madhapur, Hyderabad",
+        "screens": 5,
+        "_id": "89a46e096b9c4f32b3c39596db3150ab"
+    },
+    {
+        "theatreName": "INOX",
+        "city": "Bengaluru",
+        "address": "Mall of Mysore, MG Road, Bengaluru",
+        "screens": 4,
+        "_id": "30c8adba60fd4346b8ccd7a8ad9536c1"
+    },
+    {
+        "theatreName": "Cinepolis",
+        "city": "Chennai",
+        "address": "Season Mall, Velachery, Chennai",
+        "screens": 6,
+        "_id": "f65c46e0a26c4468b41ec7c1a65b1d37"
+    }
+]

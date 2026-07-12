@@ -1,0 +1,29 @@
+[
+    {
+        "movieId": "b3dd8e2762a644eab5236cc3b5169947",
+        "theatreId": "89a46e096b9c4f32b3c39596db3150ab",
+        "screenId": "6575cabe46f1460a97a32113dc96c51e",
+        "showDate": "2026-07-15",
+        "showTime": "10:00 AM",
+        "ticketPrice": 250,
+        "_id": "644769b615c543829e4cbc5df2efe326"
+    },
+    {
+        "movieId": "099a658d8fb44ffda79a3df28a867963",
+        "theatreId": "30c8adba60fd4346b8ccd7a8ad9536c1",
+        "screenId": "780121158d1a4d39bcc829e9ed4ec935",
+        "showDate": "2026-07-15",
+        "showTime": "2:00 PM",
+        "ticketPrice": 300,
+        "_id": "3261997d66cd4d0aa50e3cb626cf0b64"
+    },
+    {
+        "movieId": "41958d3828e741dcbda113abb7590cb7",
+        "theatreId": "f65c46e0a26c4468b41ec7c1a65b1d37",
+        "screenId": "fc8d4d3e2e66455c9148933102576e39",
+        "showDate": "2026-07-15",
+        "showTime": "7:30 PM",
+        "ticketPrice": 350,
+        "_id": "27d6305273e3445bb43728de50e12935"
+    }
+]

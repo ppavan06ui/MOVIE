@@ -1,0 +1,40 @@
+[
+    {
+        "userId": "71558b3158ce453cb64054216dacb12e",
+        "showId": "644769b615c543829e4cbc5df2efe326",
+        "seats": [
+            "A1",
+            "A2"
+        ],
+        "totalAmount": 500,
+        "paymentMethod": "UPI",
+        "status": "Confirmed",
+        "_id": "35246dd4184049bb8f2f7a17ea0f66f1"
+    },
+    {
+        "userId": "bda7af8441d949b9b4aa4b61926f53d6",
+        "showId": "3261997d66cd4d0aa50e3cb626cf0b64",
+        "seats": [
+            "C5",
+            "C6",
+            "C7"
+        ],
+        "totalAmount": 900,
+        "paymentMethod": "UPI",
+        "status": "Confirmed",
+        "_id": "5b5e6ab77f804058b6a6adcfe4bcb3c1"
+    },
+    {
+        "userId": "71558b3158ce453cb64054216dacb12e",
+        "showId": "644769b615c543829e4cbc5df2efe326",
+        "seats": [
+            "A3",
+            "A4"
+        ],
+        "totalAmount": 500.0,
+        "paymentMethod": "UPI",
+        "status": "Confirmed",
+        "createdAt": "2026-07-12T17:02:15.634843",
+        "_id": "bbfbf6bec4af44f5a5fa2d68d0b3fb97"
+    }
+]
